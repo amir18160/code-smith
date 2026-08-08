@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+#nav-bar {
+    -webkit-app-region: drag;
+}
+
+.nav-button {
+    -webkit-app-region: no-drag;
+}
+
+.tool-btn {
+    @apply flex
+        items-center
+        gap-2
+        px-3
+        py-2
+        rounded-lg
+        border
+        bg-white
+        hover:bg-gray-50
+        text-sm
+        transition;
+}
+
+.stat {
+    @apply flex
+        justify-between
+      bg-white
+        border
+        rounded-lg
+        px-3
+        py-2
+        text-sm;
+}
